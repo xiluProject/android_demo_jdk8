@@ -75,14 +75,14 @@ dependencies {
     // 以上都是用于demo演示加入的三方依赖
     // support支持库，如果是AndroidX请使用对应的支持库
     implementation 'androidx.legacy:legacy-support-v4:1.0.0'
-
-    implementation(name: 'GDT_SDK.4.662.1532', ext: 'aar')
+    //广点通sdk
+    implementation(name: 'GDT_SDK.4.712.1582', ext: 'aar')
     // 穿山甲AdapterSdk，可选的
     implementation(name: 'open_ad_sdk_7.5.1.0', ext: 'aar')
     // 百青藤AdapterSdk，可选的
     implementation(name: 'Baidu_MobAds_SDK-release_v9.450', ext: 'aar')
     // 快⼿AdapterSdk，可选的
-    implementation(name: 'KS_AD_4.4.20.1', ext: 'aar')
+    implementation(name: 'KS_AD_5.10.20', ext: 'aar')
     // 美数AdapterSdk，可选的
     implementation(name: 'MS_AD_2.5.7.7', ext: 'aar')
     implementation 'com.google.code.gson:gson:2.8.5'
@@ -90,13 +90,13 @@ dependencies {
     // 倍孜AdapterSdk，可选的
     implementation(name: 'BZ_AD_5.2.1.21', ext: 'aar')
 
-    implementation(name: 'XiluSDKCore-v1.0.8.7', ext: 'aar')
-    implementation(name: 'AdapterGDT-v1.0.8.7', ext: 'aar')
-    implementation(name: 'AdapterCSJ-v1.0.8.7', ext: 'aar')
-    implementation(name: 'AdapterBQT-v1.0.8.7', ext: 'aar')
-    implementation(name: 'AdapterKS-v1.0.8.7', ext: 'aar')
-    implementation(name: 'AdapterMS-v1.0.8.7', ext: 'aar')
-    implementation(name: 'AdapterBZ-v1.0.8.7', ext: 'aar')
+    implementation(name: 'XiluSDKCore-v1.0.8.9', ext: 'aar')
+    implementation(name: 'AdapterGDT-v1.0.8.9', ext: 'aar')
+    implementation(name: 'AdapterCSJ-v1.0.8.9', ext: 'aar')
+    implementation(name: 'AdapterBQT-v1.0.8.9', ext: 'aar')
+    implementation(name: 'AdapterKS-v1.0.8.9', ext: 'aar')
+    implementation(name: 'AdapterMS-v1.0.8.9', ext: 'aar')
+    implementation(name: 'AdapterBZ-v1.0.8.9', ext: 'aar')
     // 模块级 build.gradle
     implementation 'com.huawei.hms:ads-identifier:3.4.62.300'
     implementation 'com.hihonor.mcs:ads-identifier:1.0.2.301'

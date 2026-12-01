@@ -63,6 +63,7 @@ public class SplashAdActivity extends AppCompatActivity {
      * 是否沉浸状态栏
      */
     private boolean isImmersive;
+    private boolean jumped = false;
 
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
@@ -299,6 +300,10 @@ public class SplashAdActivity extends AppCompatActivity {
      * 跳转到主界面
      */
     private void jumpMain() {
+        if (jumped) {
+            return;
+        }
+        jumped = true;
         finish();
     }
 

@@ -1,4 +1,4 @@
-# 西陆聚合广告SDK ——接入文档 V1.0.8.6
+# 西陆聚合广告SDK ——接入文档 V1.0.8.9
 
 
 
@@ -34,7 +34,7 @@ Xilu聚合广告SDK 主要由**ADXilu核心SDK（简称ADXiluSdk）**和一个�
 
 | Name         | 大小   | 版本号    |
 | ------------ | ----  |--------|
-| ADXilu基础包 | 0.77M | V1.0.8.6 |
+| ADXilu基础包 | 0.77M | V1.0.8.9 |
 
 
 
@@ -44,8 +44,8 @@ Xilu聚合广告SDK 主要由**ADXilu核心SDK（简称ADXiluSdk）**和一个�
 |------|-------|-------------|------ |
 | bqt  | 2M    | v9.450      | 仅支持AndroidX |
 | csj  | 12.5M | v7.5.1.0    |                |
-| gdt  | 2.4M  | v4.662.1532 |                |
-| ks   | 6.3M  | v4.4.20.1   |                |
+| gdt  | 2.4M  | v4.712.1582 |                |
+| ks   | 3.6M  | v5.10.20    |                |
 | ms   | 2.1M  | v2.5.7.7    |                |
 | bz   | 2M    | v5.2.1.21   |                |
 
@@ -117,32 +117,32 @@ dependencies {
     implementation 'com.google.android.material:material:1.0.0'
 
     // ADXiluSdk核⼼库必须导⼊
-    implementation(name: 'XiluSDKCore-v1.0.8.6', ext: 'aar')
+    implementation(name: 'XiluSDKCore-v1.0.8.9', ext: 'aar')
 
     // ⼴点通AdapterSdk，可选的
-    implementation(name: 'AdapterGDT-v1.0.8.6', ext: 'aar')
-    implementation(name: 'GDT_SDK.4.662.1532', ext: 'aar')
+    implementation(name: 'AdapterGDT-v1.0.8.9', ext: 'aar')
+    implementation(name: 'GDT_SDK.4.712.1582', ext: 'aar')
 
     // 穿山甲AdapterSdk，可选的
-    implementation(name: 'AdapterCSJ-v1.0.8.6', ext: 'aar')
+    implementation(name: 'AdapterCSJ-v1.0.8.9', ext: 'aar')
     implementation(name: 'open_ad_sdk_7.5.1.0', ext: 'aar')
 
     // 百青藤AdapterSdk，可选的
-    implementation(name: 'AdapterBQT-v1.0.8.6', ext: 'aar')
+    implementation(name: 'AdapterBQT-v1.0.8.9', ext: 'aar')
     implementation(name: 'Baidu_MobAds_SDK-release_v9.450', ext: 'aar')
 
     // 快⼿AdapterSdk，可选的
-    implementation(name: 'AdapterKS-v1.0.8.6', ext: 'aar')
-    implementation(name: 'KS_AD_4.4.20.1', ext: 'aar')
+    implementation(name: 'AdapterKS-v1.0.8.9', ext: 'aar')
+    implementation(name: 'KS_AD_5.10.20', ext: 'aar')
 
     // 美数AdapterSdk，可选的
-    implementation(name: 'AdapterMS-v1.0.8.6', ext: 'aar')
+    implementation(name: 'AdapterMS-v1.0.8.9', ext: 'aar')
     implementation(name: 'MS_AD_2.5.7.7', ext: 'aar')
     implementation 'com.google.code.gson:gson:2.8.5'
     implementation 'com.squareup.okhttp3:okhttp:3.12.1'
 
     // 倍孜AdapterSdk，可选的
-    implementation(name: 'AdapterBZ-v1.0.8.6', ext: 'aar')
+    implementation(name: 'AdapterBZ-v1.0.8.9', ext: 'aar')
     implementation(name: 'BZ_AD_5.2.1.21', ext: 'aar')
 
     // 在华为、荣耀设备上获取OAID，需要额外添加以下依赖
