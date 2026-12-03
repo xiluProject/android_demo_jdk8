@@ -75,6 +75,7 @@ public class SplashAdActivity extends AppCompatActivity {
         setFullScreen();
         initView();
         initListener();
+        //初始化广告要放在onCreate中，否则温启动广告会出现问题。
         if(ADXiluSdk.getInstance().isInit()) {
             initAd();
         }else{
