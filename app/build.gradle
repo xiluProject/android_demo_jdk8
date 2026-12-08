@@ -16,8 +16,8 @@ android {
 
     defaultConfig {
         //applicationId "com.iqilu.app656"
-        //applicationId "com.yqk.commerce"
-        applicationId "com.qunze.xiju"
+        applicationId "com.pansoft.dingdongfm3"
+        //applicationId "com.qunze.xiju"
         //applicationId "com.ygk.commerce"
 
         minSdkVersion 24
