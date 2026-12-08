@@ -3,9 +3,6 @@
     xmlns:tools="http://schemas.android.com/tools"
     package="com.xilu.sdk.demo">
 
-    <!-- Demo 测试：前台服务保活 -->
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
-    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <application
         android:name=".AppApplication"
@@ -115,11 +112,6 @@
             android:theme="@style/noActionBar"
             android:exported="false"/>
 
-        <!-- Demo 测试：前台保活服务 -->
-        <service
-            android:name=".test.KeepAliveService"
-            android:exported="false"
-            android:foregroundServiceType="dataSync" />
 
     </application>
 
